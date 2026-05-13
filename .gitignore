@@ -1,0 +1,10 @@
+# Sensitive Configs
+**/application.properties
+**/env.example
+.env
+
+# Dependencies & Build
+**/node_modules/
+**/dist/
+**/target/
+.vscode/
